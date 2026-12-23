@@ -95,3 +95,7 @@ src/
 站内展示的视频、图片、游戏名称、角色名称及其他相关素材，其著作权、商标权和其他权利归米哈游及相关权利方所有。本项目不主张对上述素材享有任何权利
 
 如有版权或内容问题，请通过 [Issues](https://github.com/Trrrrw/hoyo_video/issues) 或 [contact@trrw.cn](mailto:contact@trrw.cn) 联系
+
+## 许可证
+
+本项目原创代码采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)，不向 Anthropic 及协议列明的其他排除方授权。第三方依赖及游戏素材保留各自的许可与权利归属。
